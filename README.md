@@ -45,7 +45,7 @@ npm install
 npm run dev
 ```
 
-Open the local URL displayed in the terminal (typically `http://localhost:5173`). On Windows PowerShell, use `npm.cmd` if script execution is blocked.
+**Live deployed application:** [Open Demo App on Vercel](https://demo-app-rho-flame.vercel.app/)
 
 ## ✦ Production Build
 
