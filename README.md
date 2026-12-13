@@ -79,8 +79,6 @@ Diploma CSE | Aspiring Web Developer
 
 <div align="center">
 
-[Portfolio](https://majibul-rahman-portfolio-x-8ycm.vercel.app/)
-
 ⭐ If you like this project, consider giving it a star.
 
 </div>
